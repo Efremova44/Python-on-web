@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Личный кабинет{% endblock %}{% block content %}<section class="auth"><small>ЛИЧНЫЙ КАБИНЕТ</small><h1>Здравствуйте, {{ session.username }}!</h1><p>Вы успешно вошли в свой аккаунт.</p><a class="button" href="{{ url_for('index') }}">Перейти в каталог</a></section>{% endblock %}
