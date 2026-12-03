@@ -7,7 +7,7 @@ import secrets
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY') or secrets.token_hex(32)
-DB = Path(__file__).with_name('shop.db')
+DB = Path(os.environ.get('DATABASE_PATH', Path(__file__).with_name('shop.db')))
 
 
 def get_db():
